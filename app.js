@@ -148,7 +148,7 @@ function showThought() {
 		el.classList.remove('visible');
 
 		setTimeout(() => {
-			el.innerHTML = '❤️';
+			el.innerHTML = '&#x2764;&#xFE0F;';
 			el.classList.add('ended');
 			el.classList.add('visible');
 		}, 450);
@@ -248,7 +248,7 @@ document.addEventListener('click', () => {
 				setTimeout(() => {
 					el.classList.remove('visible');
 					setTimeout(() => {
-						el.innerHTML = '❤️';
+						el.innerHTML = '&#x2764;&#xFE0F;';
 						el.classList.add('visible');
 						tickling = false;
 					}, 2000);
