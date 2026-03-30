@@ -1,0 +1,57 @@
+:root {
+	--light-bg: #f7f5f8;
+	--dark-bg: #090713;
+	--text-light: #2a2a2a;
+	--text-dark: #e8e8e8;
+	--hint-color: #999;
+	--bg-transition: background-color 2s ease;
+	--thought-transition: opacity 0.45s ease;
+	--hint-transition: opacity 1s ease;
+}
+
+body {
+	min-height: 100vh;
+	margin: 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-family: serif;
+	background-color: var(--light-bg);
+	transition: var(--bg-transition);
+}
+
+#thought {
+	max-width: 480px;
+	margin: 0;
+	font-size: clamp(1.1rem, 2.5vw, 1.4rem);
+	line-height: 1.7;
+	text-align: center;
+	color: var(--text-light);
+	opacity: 0;
+	transition: var(--thought-transition);
+}
+
+#thought.visible {
+	opacity: 1;
+}
+
+#hint {
+	position: fixed;
+	bottom: 2rem;
+	width: 100%;
+	text-align: center;
+	font-size: 0.85rem;
+	color: var(--hint-color);
+	opacity: 1;
+	transition: var(--hint-transition);
+}
+
+@media (prefers-color-scheme: dark) {
+	body {
+		background-color: var(--dark-bg);
+	}
+
+	#thought {
+		color: var(--text-dark);
+	}
+}
